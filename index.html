@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savier Vreugdehill</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        .animate-delay-1 {
+            animation-delay: 0.3s;
+        }
+        .animate-delay-2 {
+            animation-delay: 0.6s;
+        }
+        .animate-delay-3 {
+            animation-delay: 0.9s;
+        }
+        .hover-pulse:hover {
+            animation: pulse 1s infinite;
+        }
+        .checkered-bg {
+            background: 
+                linear-gradient(45deg, #e5e7eb 25%, transparent 25%) -50px 0,
+                linear-gradient(-45deg, #e5e7eb 25%, transparent 25%) -50px 0,
+                linear-gradient(45deg, transparent 75%, #e5e7eb 75%),
+                linear-gradient(-45deg, transparent 75%, #e5e7eb 75%);
+            background-size: 100px 100px;
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header & Navigation -->
+    <header class="bg-black text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center">
+                    <i class="fas fa-tachometer-alt text-white"></i>
+                </div>
+                <h1 class="text-2xl font-bold">Outspector</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="hover:text-red-500 transition duration-300">Home</a>
+                <a href="#over" class="hover:text-red-500 transition duration-300">Over</a>
+                <a href="#diensten" class="hover:text-red-500 transition duration-300">Diensten</a>
+                <a href="#contact" class="hover:text-red-500 transition duration-300">Contact</a>
+            </nav>
+            <button class="md:hidden text-white focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section 
+  id="home" 
+  class="min-h-screen flex items-center justify-center relative overflow-hidden bg-center" style="background-image: url('outspector_hero.jpg'); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="container mx-auto px-4 z-10 text-center text-white">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 animate-fade-in">OUTSPECTOR</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto animate-fade-in animate-delay-1">
+                DJ & Producer
+            </p>
+            <div class="animate-fade-in animate-delay-2">
+                <a href="#contact" class="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-full font-bold transition duration-300 inline-block hover-pulse">
+                    Begin vandaag
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-black to-transparent"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="over" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16 relative">
+                <span class="relative inline-block">
+                    Savier "Outspector" Vreugdehill
+                    <span class="absolute bottom-0 left-0 w-full h-1 bg-red-600"></span>
+                </span>
+            </h2>
+            
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 animate-fade-in">
+                    <div class="relative overflow-hidden rounded-lg shadow-xl hover-pulse">
+                        <img src="savier_about.png" 
+                             alt="Savier" class="w-full h-auto">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
+                        <div class="absolute bottom-0 left-0 p-6 text-white">
+                            <h3 class="text-xl font-bold">Savier Vreugdehill</h3>
+                            <p>DJ en Producer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-bold mb-6 animate-fade-in animate-delay-1">Over Savier</h3>
+                    <p class="text-gray-700 mb-8 animate-fade-in animate-delay-1">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris. Vivamus hendrerit arcu sed erat molestie vehicula. Sed auctor neque eu tellus rhoncus ut eleifend nibh porttitor. Ut in nulla enim.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start animate-fade-in animate-delay-2">
+                            <div class="bg-red-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-bolt text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Snelheid</h4>
+                                <p class="text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start animate-fade-in animate-delay-2">
+                            <div class="bg-red-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-cogs text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Precisie</h4>
+                                <p class="text-gray-600">Vivamus hendrerit arcu sed erat molestie vehicula. Sed auctor neque eu tellus.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start animate-fade-in animate-delay-2">
+                            <div class="bg-red-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-shield-alt text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Betrouwbaarheid</h4>
+                                <p class="text-gray-600">Ut in nulla enim. Phasellus molestie magna non est bibendum non venenatis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="diensten" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16 relative">
+                <span class="relative inline-block">
+                    Wat ik aan bied
+                    <span class="absolute bottom-0 left-0 w-full h-1 bg-red-600"></span>
+                </span>
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition duration-300 animate-fade-in hover-pulse">
+                    <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-search text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4">DJ Lessen</h3>
+                    <p class="text-gray-600 text-center">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris. Vivamus hendrerit arcu sed erat molestie vehicula.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition duration-300 animate-fade-in animate-delay-1 hover-pulse">
+                    <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-chart-line text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4">Les 1</h3>
+                    <p class="text-gray-600 text-center">
+                        Sed auctor neque eu tellus rhoncus ut eleifend nibh porttitor. Ut in nulla enim. Phasellus molestie magna non est bibendum.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition duration-300 animate-fade-in animate-delay-2 hover-pulse">
+                    <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-tools text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4">Song Producer</h3>
+                    <p class="text-gray-600 text-center">
+                        Non venenatis nisl tempor. Suspendisse dictum feugiat nisl ut dapibus. Mauris iaculis porttitor posuere. Praesent id metus.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="py-20 bg-black text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <i class="fas fa-quote-left text-red-600 text-4xl mb-8 animate-fade-in"></i>
+                <p class="text-xl md:text-2xl italic mb-8 animate-fade-in animate-delay-1">
+                    "Non venenatis nisl tempor. Suspendisse dictum feugiat nisl ut dapibus. Mauris iaculis porttitor posuere. Praesent id metus."
+                </p>
+                <div class="flex items-center justify-center space-x-4 animate-fade-in animate-delay-2">
+                    <div class="w-12 h-12 rounded-full bg-gray-700 overflow-hidden">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Doe" class="w-full h-full object-cover">
+                    </div>
+                    <div class="text-left">
+                        <h4 class="font-bold">Timme M</h4>
+                        <p class="text-gray-400 text-sm">CEO, Proven Media</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16 relative">
+                <span class="relative inline-block">
+                    Contact
+                    <span class="absolute bottom-0 left-0 w-full h-1 bg-red-600"></span>
+                </span>
+            </h2>
+            
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2 animate-fade-in">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Naam</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-gray-700 font-medium mb-2">E-mail</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500">
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Bericht</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-full font-bold transition duration-300 w-full hover-pulse">
+                            Verstuur Bericht
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="md:w-1/2 animate-fade-in animate-delay-1">
+                    <div class="bg-gray-100 p-8 rounded-lg h-full">
+                        <h3 class="text-2xl font-bold mb-6">Contactgegevens</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                               
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-red-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-phone-alt text-red-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Telefoon</h4>
+                                    <p class="text-gray-600">+31 123 456 789</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-red-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-envelope text-red-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">E-mail</h4>
+                                    <p class="text-gray-600">info@outspector.nl</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="font-bold mb-4">Volg ons</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-gray-200 w-10 h-10 rounded-full flex items-center justify-center hover:bg-red-600 hover:text-white transition duration-300">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="bg-gray-200 w-10 h-10 rounded-full flex items-center justify-center hover:bg-red-600 hover:text-white transition duration-300">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="bg-gray-200 w-10 h-10 rounded-full flex items-center justify-center hover:bg-red-600 hover:text-white transition duration-300">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="bg-gray-200 w-10 h-10 rounded-full flex items-center justify-center hover:bg-red-600 hover:text-white transition duration-300">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-red-600 rounded-full flex items-center justify-center">
+                            <i class="fas fa-tachometer-alt text-white text-sm"></i>
+                        </div>
+                        <h2 class="text-xl font-bold">OUTSPECTOR</h2>
+                    </div>
+                    <p class="text-gray-400 mt-2">DJ & Producer</p>
+                </div>
+                
+                <div class="text-center md:text-right">
+                    <p class="text-gray-400 mb-2">© 2025 Outspector. Alle rechten voorbehouden.</p>
+                    <a href="https://provenmedia.nl" target="_blank" class="text-gray-400 hover:text-white transition duration-300">
+                        Gemaakt door Proven Media
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple animation trigger on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const animateElements = document.querySelectorAll('.animate-fade-in');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            animateElements.forEach(element => {
+                observer.observe(element);
+            });
+            
+            // Mobile menu toggle (would need implementation)
+            const mobileMenuButton = document.querySelector('button.md\\:hidden');
+            mobileMenuButton.addEventListener('click', function() {
+                // Implement mobile menu toggle functionality here
+                console.log('Mobile menu clicked');
+            });
+        });
+    </script>
+</body>
+</html>
